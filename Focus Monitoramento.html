@@ -1,0 +1,47 @@
+<!doctype html>
+<html lang="pt-BR" class="scroll-smooth">
+  <head>
+    <meta charset="utf-8" />
+    <meta
+      name="viewport"
+      content="width=device-width, initial-scale=1.0, viewport-fit=cover"
+    />
+    <title>Focus Monitoramento – Central de Incêndios</title>
+    <meta
+      name="description"
+      content="Central de monitoramento e prevenção de incêndios para empresas, em português. Painel com sensores de calor, alertas por cores como a Defesa Civil, mapa tático das unidades, ficha digital de ocorrência, histórico, relatórios NR-23 e assistente de análise."
+    />
+
+    <!-- Fonte Inter via Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap"
+      rel="stylesheet"
+    />
+
+    <link rel="stylesheet" href="style.css" />
+    <!-- Tailwind CSS via CDN -->
+    <script src="https://cdn.tailwindcss.com"></script>
+    <script defer src="script.js"></script>
+  </head>
+  <body
+    class="bg-slate-100 text-slate-900 dark:bg-slate-950 dark:text-slate-100 font-sans antialiased selection:bg-orange-500 selection:text-white"
+  >
+    <!-- Container Principal da Aplicação -->
+    <div id="app" class="min-h-screen"></div>
+
+    <!-- Container de Notificações Flutuantes (Toasts) -->
+    <div
+      id="toast"
+      aria-live="polite"
+      class="fixed right-4 bottom-4 z-50 flex flex-col gap-2 max-w-sm w-full pointer-events-none px-2 sm:px-0 print:hidden"
+    ></div>
+
+    <!-- Modal de Visualização de Ficha / Protocolo de Emergência -->
+    <div
+      id="modal-root"
+      class="fixed inset-0 z-40 hidden items-center justify-center bg-slate-950/75 backdrop-blur-sm p-4 print:static print:bg-transparent print:p-0"
+    ></div>
+  </body>
+</html>
